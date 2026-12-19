@@ -219,16 +219,16 @@ for diplome in PARCOURS:
         diplome["titre_en"] = "Bachelor's degree in Applied Mathematics"
 
 # Enseignement au secondaire à Sherbrooke (affiché sur la page Enseignement et dans l'expérience du CV du site).
-# Informations fournies : recruté par le CSSRS, suppléance à l'École secondaire du Triolet, 11 décembre 2026.
-# Matière enseignée et date de fin : non précisées, donc non affichées.
+# Informations fournies : recruté par le CSSRS, suppléance à l'École secondaire du Triolet, 11 décembre 2026,
+# mathématiques en secondaire 3. Date de fin : non précisée, donc non affichée.
 SUPPLEANCES = [
     {
         "date": "11 décembre 2026", "date_en": "December 11, 2026",
         "titre": "Enseignant suppléant", "titre_en": "Substitute teacher",
         "lieu": "Centre de services scolaire de la Région-de-Sherbrooke (CSSRS) · Sherbrooke (Québec)",
         "lieu_en": "Centre de services scolaire de la Région-de-Sherbrooke (CSSRS) · Sherbrooke, Quebec",
-        "detail": "Suppléance à l'École secondaire du Triolet.",
-        "detail_en": "Substitute teaching at École secondaire du Triolet.",
+        "detail": "Suppléance à l'École secondaire du Triolet : mathématiques, secondaire 3.",
+        "detail_en": "Substitute teaching at École secondaire du Triolet: mathematics, Secondary 3.",
     },
 ]
 
