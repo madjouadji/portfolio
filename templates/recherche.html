@@ -4,6 +4,15 @@
     <h1>{{ t.h1 }}</h1>
     <p>{{ recherche_intro }}</p>
 
+    {% if prepublications %}
+    <h2>{{ t.prepublications }}</h2>
+    <ol class="papers">
+      {% for p in prepublications %}
+      <li><b><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.titre }}</a></b><span class="meta">{{ p.auteurs }} · {{ p.date }}</span><span class="meta">{{ p.statut }} · <a href="{{ p.url }}" target="_blank" rel="noopener">arXiv:{{ p.arxiv }} [{{ p.categorie }}]</a> · <a href="{{ p.url_pdf }}" target="_blank" rel="noopener">PDF</a></span></li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+
     <h2>{{ ui.accueil.themes }}</h2>
     <div class="axes">
       {% for axe in recherches %}

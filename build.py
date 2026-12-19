@@ -88,7 +88,7 @@ def construire_site():
         **C.INFOS, "recherches": C.RECHERCHES, "parcours": C.PARCOURS, "cvs_source": C.CV,
         "exposes": C.EXPOSES, "distinctions": C.DISTINCTIONS, "memoires": C.MEMOIRES,
         "experiences_academiques": C.EXPERIENCES_ACADEMIQUES, "travail_anterieur": C.TRAVAIL_ANTERIEUR,
-        "auxiliariats": C.AUXILIARIATS,
+        "auxiliariats": C.AUXILIARIATS, "suppleances": C.SUPPLEANCES, "prepublications": C.PREPUBLICATIONS,
     }
     portrait = (RACINE / "ressources" / "assets" / "portrait.jpg").exists()
     # Numéro de version de styles.css et site.js : change à chaque modification,

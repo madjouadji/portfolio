@@ -218,7 +218,22 @@ for diplome in PARCOURS:
         diplome["titre_fr"] = "Licence en mathématiques appliquées"
         diplome["titre_en"] = "Bachelor's degree in Applied Mathematics"
 
+# Enseignement au secondaire à Sherbrooke (affiché sur la page Enseignement et dans l'expérience du CV du site).
+# Informations fournies : recruté par le CSSRS, suppléance à l'École secondaire du Triolet, 11 décembre 2026.
+# Matière enseignée et date de fin : non précisées, donc non affichées.
+SUPPLEANCES = [
+    {
+        "date": "11 décembre 2026", "date_en": "December 11, 2026",
+        "titre": "Enseignant suppléant", "titre_en": "Substitute teacher",
+        "lieu": "Centre de services scolaire de la Région-de-Sherbrooke (CSSRS) · Sherbrooke (Québec)",
+        "lieu_en": "Centre de services scolaire de la Région-de-Sherbrooke (CSSRS) · Sherbrooke, Quebec",
+        "detail": "Suppléance à l'École secondaire du Triolet.",
+        "detail_en": "Substitute teaching at École secondaire du Triolet.",
+    },
+]
+
 EXPERIENCES_ACADEMIQUES = [
+    *SUPPLEANCES,
     {
         "date": "Depuis 2025", "date_en": "Since 2025",
         "titre": "Auxiliaire d'enseignement", "titre_en": "Teaching assistant",
@@ -318,6 +333,23 @@ DISTINCTIONS = [
         "detail": "UFR des sciences et technologies · Université Gaston Berger, Sénégal",
         "detail_en": "UFR of Sciences and Technologies · Université Gaston Berger, Senegal",
         "url": "",
+    },
+]
+
+# Prépublications (articles déposés sur arXiv, pas encore publiés dans une revue).
+# Titre, auteur et identifiant repris de la page arXiv : https://arxiv.org/abs/2612.29314
+# Ajouter une prépublication : copier un bloc ci-dessous (la plus récente en premier).
+PREPUBLICATIONS = [
+    {
+        "titre": "Symplectic groupoids and cotangent models of Poisson surfaces",
+        "auteurs": "Adji Madjou",
+        "arxiv": "2612.29314",
+        "categorie": "math.SG",
+        "url": "https://arxiv.org/abs/2612.29314",
+        "url_pdf": "https://arxiv.org/pdf/2612.29314",
+        "date": "décembre 2026", "date_en": "December 2026",
+        "statut": "Prépublication soumise sur arXiv, non publiée dans une revue",
+        "statut_en": "Preprint submitted to arXiv, not yet published in a journal",
     },
 ]
 

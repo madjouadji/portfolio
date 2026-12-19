@@ -159,6 +159,9 @@ UI["fr"].update({
     "auxiliariats": "Auxiliariats d'enseignement",
     "secondaire": "Enseignement au secondaire",
 })
+UI["fr"]["recherche"]["prepublications"] = "Prépublications"
+UI["en"]["recherche"]["prepublications"] = "Preprints"
+
 UI["en"].update({
     "departement": "Department of Mathematics",
     "copie_ok": "Copied ✓",

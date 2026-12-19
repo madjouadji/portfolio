@@ -10,5 +10,8 @@
     {% endfor %}
 
     <h2>{{ ui.secondaire }}</h2>
+    {% for s in suppleances %}
+    <div class="row"><div class="y">{{ s.date }}</div><div class="what"><b>{{ s.titre }}</b>{{ s.lieu }}<span class="detail">{{ s.detail }}</span></div></div>
+    {% endfor %}
     <div class="row"><div class="y">2019–2022</div><div class="what"><b>Togo</b>{{ enseignement_secondaire }}</div></div>
 {% endblock %}
