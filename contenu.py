@@ -37,13 +37,14 @@ INFOS = {
         "a teaching internship at Lycée BAMABODOLO in Togo."
     ),
     "recherche_intro_fr": (
-        "Mes travaux doctoraux explorent la géométrie complexe et de Poisson, "
-        "notamment les groupoïdes symplectiques holomorphes et les structures "
-        "hyperkählériennes."
+        "Mes recherches portent sur la géométrie complexe et la géométrie de Poisson holomorphe. "
+        "Je m'intéresse en particulier à l'intégration des structures de Poisson holomorphes "
+        "par des groupoïdes symplectiques, ainsi qu'aux métriques hyperkählériennes."
     ),
     "recherche_intro_en": (
-        "My doctoral research explores complex and Poisson geometry, "
-        "particularly holomorphic symplectic groupoids and hyperkähler structures."
+        "My research focuses on complex geometry and holomorphic Poisson geometry. "
+        "I am particularly interested in the integration of holomorphic Poisson structures "
+        "by symplectic groupoids, as well as hyperkähler metrics."
     ),
 }
 
@@ -197,14 +198,14 @@ INFOS["presentation_en"] = (
     "and holomorphic symplectic groupoids. I also work as a mathematics teaching assistant."
 )
 INFOS["recherche_intro_fr"] = (
-    "Mes recherches portent sur la géométrie complexe et l'intégration de structures "
-    "de Poisson holomorphes par des groupoïdes symplectiques. "
-    "Je m'intéresse également aux structures hyperkählériennes et à leurs constructions locales."
+    "Mes recherches portent sur la géométrie complexe et la géométrie de Poisson holomorphe. "
+    "Je m'intéresse en particulier à l'intégration des structures de Poisson holomorphes "
+    "par des groupoïdes symplectiques, ainsi qu'aux métriques hyperkählériennes."
 )
 INFOS["recherche_intro_en"] = (
-    "My research focuses on complex geometry and on the integration of holomorphic "
-    "Poisson structures by symplectic groupoids. I am also interested in hyperkähler "
-    "structures and their local constructions."
+    "My research focuses on complex geometry and holomorphic Poisson geometry. "
+    "I am particularly interested in the integration of holomorphic Poisson structures "
+    "by symplectic groupoids, as well as hyperkähler metrics."
 )
 
 # Précisions sur les intitulés de diplômes à partir du CV universitaire.
