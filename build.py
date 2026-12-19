@@ -89,12 +89,15 @@ def construire_site():
         "exposes": C.EXPOSES, "distinctions": C.DISTINCTIONS, "memoires": C.MEMOIRES,
         "experiences_academiques": C.EXPERIENCES_ACADEMIQUES, "travail_anterieur": C.TRAVAIL_ANTERIEUR,
         "auxiliariats": C.AUXILIARIATS, "suppleances": C.SUPPLEANCES, "prepublications": C.PREPUBLICATIONS,
+        "implications": C.IMPLICATIONS,
     }
-    portrait = (RACINE / "ressources" / "assets" / "portrait.jpg").exists()
-    # Numéro de version de styles.css et site.js : change à chaque modification,
-    # pour que les navigateurs ne gardent pas l'ancienne version en mémoire.
+    fichier_portrait = RACINE / "ressources" / "assets" / "portrait.jpg"
+    portrait = fichier_portrait.exists()
+    # Numéro de version de styles.css, site.js et de la photo : change à chaque modification,
+    # pour que les navigateurs et les aperçus de partage ne gardent pas l'ancienne version en mémoire.
     version = sha1((RACINE / "ressources" / "styles.css").read_bytes()
-                   + (RACINE / "ressources" / "js" / "site.js").read_bytes()).hexdigest()[:10]
+                   + (RACINE / "ressources" / "js" / "site.js").read_bytes()
+                   + (fichier_portrait.read_bytes() if portrait else b"")).hexdigest()[:10]
     manquants_cv = []
 
     for lang in LANGUES:

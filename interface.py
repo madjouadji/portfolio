@@ -74,7 +74,8 @@ UI = {
                 "expérience en enseignement, distinctions et compétences."
             ),
             "kicker": "Curriculum vitæ", "h1": "Parcours", "telecharger": "Télécharger le CV (PDF)",
-            "formation": "Formation", "experience": "Expérience", "distinctions": "Bourses et distinctions",
+            "formation": "Formation", "experience": "Expérience", "implication": "Implication",
+            "distinctions": "Bourses et distinctions",
         },
     },
     "en": {
@@ -145,7 +146,8 @@ UI = {
                 "teaching experience, awards and skills."
             ),
             "kicker": "Curriculum vitae", "h1": "Background", "telecharger": "Download CV (PDF)",
-            "formation": "Education", "experience": "Experience", "distinctions": "Scholarships and awards",
+            "formation": "Education", "experience": "Experience", "implication": "Involvement",
+            "distinctions": "Scholarships and awards",
         },
     },
 }

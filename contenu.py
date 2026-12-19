@@ -250,6 +250,21 @@ EXPERIENCES_ACADEMIQUES = [
     },
 ]
 
+# Implication : participation à des projets de l'université (page CV du site et CV PDF).
+# Du plus récent au plus ancien. Texte fourni tel quel : « Participation au projet de référencement de
+# l'Université de Sherbrooke (USherbrooke International), 2026 : contribution au rayonnement de l'Université. »
+# Le champ « lieu » est identique en français et en anglais, donc sans version « _en ».
+IMPLICATIONS = [
+    {
+        "date": "2026",
+        "titre": "Participation au projet de référencement de l'Université de Sherbrooke",
+        "titre_en": "Participation in the Université de Sherbrooke referencing project",
+        "lieu": "USherbrooke International",
+        "detail": "Contribution au rayonnement de l'Université.",
+        "detail_en": "Contribution to the University's outreach.",
+    },
+]
+
 TRAVAIL_ANTERIEUR = [
     {
         "titre": "Étude du paludisme chez les enfants de moins de cinq ans et chimioprévention du paludisme saisonnier",

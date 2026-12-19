@@ -23,7 +23,7 @@
   <meta property="og:title" content="{{ titre_complet }}">
   <meta property="og:description" content="{{ description }}">
   <meta property="og:url" content="{{ url_page }}">
-  {% if portrait_disponible %}<meta property="og:image" content="{{ url_site }}/assets/portrait.jpg">
+  {% if portrait_disponible %}<meta property="og:image" content="{{ url_site }}/assets/portrait.jpg?v={{ version }}">
   <meta name="twitter:card" content="summary">{% endif %}
   <script type="application/ld+json">{{ {
     "@context": "https://schema.org",
@@ -35,7 +35,7 @@
     "affiliation": {"@type": "CollegeOrUniversity", "name": "Université de Sherbrooke"},
     "email": "mailto:" ~ email,
     "url": url_accueil,
-    "image": url_site ~ "/assets/portrait.jpg",
+    "image": url_site ~ "/assets/portrait.jpg?v=" ~ version,
     "knowsAbout": ui.knows,
     "inLanguage": ui.html_lang
   } | tojson }}</script>

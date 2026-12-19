@@ -14,6 +14,13 @@
     <div class="row"><div class="y">{{ e.date }}</div><div class="what"><b>{{ e.titre }}</b>{{ e.lieu }}<span class="detail">{{ e.detail }}</span></div></div>
     {% endfor %}
 
+    {% if implications %}
+    <h2>{{ t.implication }}</h2>
+    {% for i in implications %}
+    <div class="row"><div class="y">{{ i.date }}</div><div class="what"><b>{{ i.titre }}</b>{{ i.lieu }}<span class="detail">{{ i.detail }}</span></div></div>
+    {% endfor %}
+    {% endif %}
+
     <h2>{{ t.distinctions }}</h2>
     {% for d in distinctions %}
     <div class="row"><div class="y">{{ d.annee }}</div><div class="what"><b>{% if d.url %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.titre }}</a>{% else %}{{ d.titre }}{% endif %}</b>{{ d.detail }}</div></div>

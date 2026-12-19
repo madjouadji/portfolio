@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 {% set t = ui.accueil %}
-    {% if portrait_disponible %}<div class="portrait"><img src="{{ pre }}assets/portrait.jpg" alt="{{ t.alt_portrait.format(nom=nom) }}" width="320" height="320"></div>{% endif %}
+    {% if portrait_disponible %}<div class="portrait"><img src="{{ pre }}assets/portrait.jpg?v={{ version }}" alt="{{ t.alt_portrait.format(nom=nom) }}" width="320" height="320"></div>{% endif %}
     <h3>Introduction</h3>
     <p>{{ presentation }}</p>
     <dl class="facts">
