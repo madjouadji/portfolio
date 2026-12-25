@@ -202,14 +202,16 @@ INFOS["presentation_en"] = (
 )
 # Deuxième paragraphe : uniquement des faits déjà présents dans PARCOURS et dans le CV.
 INFOS["presentation_suite_fr"] = (
-    "J'ai fait mon master 2 en mathématiques fondamentales à Nantes Université (2024–2025), après des études "
-    "de master à l'Université Gaston Berger, au Sénégal, et une licence à l'Université de Kara, au Togo. "
-    "J'ai aussi enseigné au secondaire au Togo (2019–2022, stage inclus)."
+    "J'ai fait mon master 2 en mathématiques fondamentales à Nantes Université, en France (2024–2025), après "
+    "un master en mathématiques appliquées (géométrie, algèbre et applications) à l'Université Gaston Berger, "
+    "au Sénégal (2022–2024), et une licence en mathématiques appliquées à l'Université de Kara, au Togo "
+    "(2016–2019). J'ai aussi enseigné au secondaire au Togo (2019–2022, stage inclus)."
 )
 INFOS["presentation_suite_en"] = (
-    "I completed my Master 2 in Fundamental Mathematics at Nantes Université (2024–2025), after graduate "
-    "studies at Université Gaston Berger in Senegal and a bachelor's degree at Université de Kara in Togo. "
-    "I also taught at secondary level in Togo (2019–2022, internship included)."
+    "I completed my Master 2 in Fundamental Mathematics at Nantes Université, France (2024–2025), after "
+    "a master's degree in Applied Mathematics (geometry, algebra and applications) at Université Gaston Berger, "
+    "Senegal (2022–2024), and a bachelor's degree in Applied Mathematics at Université de Kara, Togo "
+    "(2016–2019). I also taught at secondary level in Togo (2019–2022, internship included)."
 )
 INFOS["recherche_intro_fr"] = (
     "Mes recherches portent sur la géométrie complexe et la géométrie de Poisson holomorphe. "
