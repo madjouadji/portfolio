@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  {% if ancien_dossier %}
+  <script>
+    /* Anciennes adresses (https://{{ hote }}/{{ ancien_dossier }}/…), encore affichées par Google ou dans d'anciens liens :
+       renvoi vers la page équivalente du site actuel. Les adresses qui ne commencent pas par « /{{ ancien_dossier }} »
+       ne sont pas touchées, donc pas de boucle possible. */
+    (function () {
+      var m = location.pathname.match(/^\/{{ ancien_dossier }}(\/.*)?$/);
+      if (m) location.replace((m[1] || "/") + location.search + location.hash);
+    })();
+  </script>
+  {% endif %}
+  <title>{{ nom }} — Page introuvable · Page not found</title>
+  <style>
+    html { background: #f7efd9; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box;
+      font: 400 18px/1.6 Georgia, "Times New Roman", serif; color: #3a3833;
+      background: radial-gradient(900px 480px at 50% -8%, rgba(242, 196, 88, .34), transparent 70%), #f7efd9;
+    }
+    main { max-width: 560px; text-align: center; }
+    h1 { margin: 0; font: 600 30px/1.15 "Helvetica Neue", Arial, sans-serif; letter-spacing: .015em; color: #1a2236; }
+    .trait { width: 72px; height: 3px; margin: 14px auto 24px; border-radius: 2px; background: linear-gradient(90deg, #c15f3c, #d97757 45%, #788c5d); }
+    p { margin: 0 0 14px; }
+    .liens { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+    .liens a {
+      font: 600 12.5px/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase;
+      text-decoration: none; color: #1a2236; padding: 12px 18px; border-radius: 999px; border: 1.5px solid #b5532f;
+    }
+    .liens a:hover, .liens a:focus-visible { background: rgba(193, 95, 60, .1); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>{{ nom }}</h1>
+    <div class="trait"></div>
+    <p lang="fr">Cette page n'existe pas ou a changé d'adresse. Le site se trouve à <b>{{ hote }}</b>.</p>
+    <p lang="en">This page does not exist or has moved. The site is now at <b>{{ hote }}</b>.</p>
+    <div class="liens">
+      <a href="{{ url_site }}/">Accueil</a>
+      <a href="{{ url_site }}/en/">Home (English)</a>
+    </div>
+  </main>
+</body>
+</html>

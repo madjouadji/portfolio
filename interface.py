@@ -32,6 +32,7 @@ UI = {
                 "géométrie de Poisson, groupoïdes symplectiques holomorphes. Recherche, exposés, enseignement et CV."
             ),
             "kicker": "Doctorant en mathématiques",
+            "apropos": "À propos", "contact": "Contact", "cv_pdf": "Curriculum vitæ (PDF)",
             "alt_portrait": "Portrait d'{nom}, doctorant en mathématiques à l'Université de Sherbrooke",
             "institution": "Institution", "institution_valeur": "Université de Sherbrooke, Québec",
             "direction": "Direction", "direction_valeur": "Maxence Mayrand",
@@ -104,6 +105,7 @@ UI = {
                 "Poisson geometry, holomorphic symplectic groupoids. Research, talks, teaching and CV."
             ),
             "kicker": "PhD student in mathematics",
+            "apropos": "About", "contact": "Contact", "cv_pdf": "Curriculum vitae (PDF)",
             "alt_portrait": "Portrait of {nom}, PhD student in mathematics at Université de Sherbrooke",
             "institution": "Institution", "institution_valeur": "Université de Sherbrooke, Quebec",
             "direction": "Supervisor", "direction_valeur": "Maxence Mayrand",
@@ -161,8 +163,8 @@ UI["fr"].update({
     "auxiliariats": "Auxiliariats d'enseignement",
     "secondaire": "Enseignement au secondaire",
 })
-UI["fr"]["recherche"]["prepublications"] = "Prépublications"
-UI["en"]["recherche"]["prepublications"] = "Preprints"
+UI["fr"]["recherche"]["prepublications"] = "Papiers"
+UI["en"]["recherche"]["prepublications"] = "Papers"
 
 UI["en"].update({
     "departement": "Department of Mathematics",

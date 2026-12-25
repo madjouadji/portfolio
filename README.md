@@ -76,17 +76,20 @@ une fois le site publié : n'y mettre ni téléphone ni adresse personnelle.
 Après `python3 build.py`, le dossier `site/` contient :
 `index.html`, `recherche.html`, `exposes.html`, `enseignement.html`, `cv.html`,
 et en anglais `en/index.html`, `en/research.html`, `en/talks.html`, `en/teaching.html`, `en/cv.html`,
-plus `sitemap.xml`, `robots.txt`, le fichier de validation Google, `styles.css`, `js/site.js`, `assets/`, `cv/`.
+plus `sitemap.xml`, `robots.txt`, `404.html` (page affichée pour toute adresse inexistante ; elle renvoie les anciennes
+adresses `/portfolio/…` vers la page équivalente), le fichier de validation Google, `styles.css`, `js/site.js`, `assets/`, `cv/`.
 
 ## Google Search Console (apparaître dans Google)
 
 1. Ouvrir https://search.google.com/search-console et choisir la propriété
-   **Préfixe de l'URL** : `https://madjouadji.github.io/portfolio/`.
+   **Préfixe de l'URL** : `https://madjouadji.github.io/`.
 2. Validation : le fichier `google0715c4e7b75eb266.html` (dans `ressources/verification/`) est publié
    à la racine du site ; cliquer sur « Valider ».
 3. Menu **Sitemaps** → saisir `sitemap.xml` → **Envoyer**.
-   Adresse complète : `https://madjouadji.github.io/portfolio/sitemap.xml` (10 pages, FR + EN).
+   Adresse complète : `https://madjouadji.github.io/sitemap.xml` (10 pages, FR + EN).
 4. Facultatif : **Inspection de l'URL** → coller l'adresse de l'accueil → « Demander l'indexation ».
 
-Remarque : comme le site est dans un sous-dossier (`/portfolio/`), Google ne lit pas son `robots.txt` ;
-c'est l'envoi du sitemap dans la Search Console (étape 3) qui compte.
+Remarque : le dépôt s'appelle `madjouadji.github.io`, donc le site est à la racine de l'adresse
+(`https://madjouadji.github.io/`) : Google lit son `robots.txt`, qui indique le sitemap. L'envoi du sitemap
+dans la Search Console (étape 3) reste recommandé. Avant le renommage du dépôt (qui s'appelait `portfolio`),
+le site était à `https://madjouadji.github.io/portfolio/` ; cette ancienne adresse n'existe plus (erreur 404).

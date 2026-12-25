@@ -14,8 +14,9 @@ INFOS = {
     "email": "Adji.Madjou@USherbrooke.ca",
     "titre_site": "Adji Madjou | Mathématiques, recherche et enseignement",
     # Adresse publique du site (sert au sitemap, aux liens canoniques et aux aperçus de partage).
-    # À modifier si le dépôt GitHub change de nom, par exemple "https://madjouadji.github.io".
-    "url_site": "https://madjouadji.github.io/portfolio",
+    # À modifier si le dépôt GitHub change de nom : le site est à la racine (https://madjouadji.github.io)
+    # tant que le dépôt s'appelle madjouadji.github.io ; avec un autre nom, ce serait .../nom-du-depot.
+    "url_site": "https://madjouadji.github.io",
     "presentation_fr": (
         "Doctorant en mathématiques à l'Université de Sherbrooke, je mène des recherches "
         "en géométrie complexe et en géométrie de Poisson. J'accompagne également "
@@ -186,16 +187,29 @@ CV = [
 
 # DEBUT AJOUT CV2026 — données du CV académique et informations du 14 novembre 2026
 # Tu peux modifier les textes des listes ci-dessous dans ce même fichier.
+# Page d'accueil, section « À propos » (deux paragraphes). Un lien s'écrit [texte](adresse).
 INFOS["presentation_fr"] = (
-    "Doctorant en mathématiques à l'Université de Sherbrooke, sous la direction de "
-    "Maxence Mayrand, je travaille en géométrie complexe, en géométrie de Poisson "
-    "et sur les groupoïdes symplectiques holomorphes. "
+    "Doctorant en mathématiques à l'[Université de Sherbrooke](https://www.usherbrooke.ca/mathematiques/), "
+    "sous la direction de [Maxence Mayrand](https://maxencemayrand.github.io/), je travaille en géométrie "
+    "complexe, en géométrie de Poisson et sur les groupoïdes symplectiques holomorphes. "
     "Je participe aussi à l'enseignement universitaire des mathématiques."
 )
 INFOS["presentation_en"] = (
-    "I am a PhD student in Mathematics at Université de Sherbrooke, supervised by "
-    "Maxence Mayrand. My research focuses on complex geometry, Poisson geometry, "
-    "and holomorphic symplectic groupoids. I also work as a mathematics teaching assistant."
+    "I am a PhD student in Mathematics at [Université de Sherbrooke](https://www.usherbrooke.ca/mathematiques/), "
+    "supervised by [Maxence Mayrand](https://maxencemayrand.github.io/). My research focuses on complex "
+    "geometry, Poisson geometry, and holomorphic symplectic groupoids. "
+    "I also work as a mathematics teaching assistant."
+)
+# Deuxième paragraphe : uniquement des faits déjà présents dans PARCOURS et dans le CV.
+INFOS["presentation_suite_fr"] = (
+    "J'ai fait mon master 2 en mathématiques fondamentales à Nantes Université (2024–2025), après des études "
+    "de master à l'Université Gaston Berger, au Sénégal, et une licence à l'Université de Kara, au Togo. "
+    "J'ai aussi enseigné au secondaire au Togo (2019–2022, stage inclus)."
+)
+INFOS["presentation_suite_en"] = (
+    "I completed my Master 2 in Fundamental Mathematics at Nantes Université (2024–2025), after graduate "
+    "studies at Université Gaston Berger in Senegal and a bachelor's degree at Université de Kara in Togo. "
+    "I also taught at secondary level in Togo (2019–2022, internship included)."
 )
 INFOS["recherche_intro_fr"] = (
     "Mes recherches portent sur la géométrie complexe et la géométrie de Poisson holomorphe. "
@@ -352,9 +366,10 @@ DISTINCTIONS = [
     },
 ]
 
-# Prépublications (articles déposés sur arXiv, pas encore publiés dans une revue).
+# Papiers (articles déposés sur arXiv) : section « Papiers » / « Papers » de la page Recherche.
 # Titre, auteur et identifiant repris de la page arXiv : https://arxiv.org/abs/2612.29314
-# Ajouter une prépublication : copier un bloc ci-dessous (la plus récente en premier).
+# Ajouter un papier : copier un bloc ci-dessous (le plus récent en premier).
+# Le champ facultatif « statut » (et « statut_en ») ajoute une mention avant le lien arXiv ; il est volontairement absent.
 PREPUBLICATIONS = [
     {
         "titre": "Symplectic groupoids and cotangent models of Poisson surfaces",
@@ -364,8 +379,6 @@ PREPUBLICATIONS = [
         "url": "https://arxiv.org/abs/2612.29314",
         "url_pdf": "https://arxiv.org/pdf/2612.29314",
         "date": "décembre 2026", "date_en": "December 2026",
-        "statut": "Prépublication soumise sur arXiv, non publiée dans une revue",
-        "statut_en": "Preprint submitted to arXiv, not yet published in a journal",
     },
 ]
 

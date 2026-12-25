@@ -6,12 +6,15 @@
 Le bouton FR | EN du menu passe d'une page à son équivalent dans l'autre langue.
 Lancer : python3 lancer_site.py
 """
+import re
 from datetime import date
 from hashlib import sha1
 from pathlib import Path
 from shutil import copy2, copytree, rmtree
+from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 import contenu as C
 from interface import UI
@@ -19,6 +22,7 @@ from interface import UI
 RACINE = Path(__file__).resolve().parent
 DESTINATION = RACINE / "site"
 LANGUES = ("fr", "en")
+ANCIEN_DOSSIER = "portfolio"  # ancien nom du dépôt : le site était à https://madjouadji.github.io/portfolio/
 
 # (clé de page, fichier français, fichier anglais (dans en/), gabarit)
 PAGES = (
@@ -30,6 +34,19 @@ PAGES = (
 )
 
 TRADUCTIONS_MANQUANTES = []
+
+MOTIF_LIEN = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def filtre_liens(texte):
+    """Filtre Jinja : écrit [texte](adresse) comme un lien ; tout le reste du texte est échappé (aucun HTML accepté)."""
+    texte, sortie, debut = str(texte), [], 0
+    for m in MOTIF_LIEN.finditer(texte):
+        sortie.append(escape(texte[debut:m.start()]))
+        sortie.append(Markup('<a href="{}" target="_blank" rel="noopener">{}</a>').format(m.group(2), m.group(1)))
+        debut = m.end()
+    sortie.append(escape(texte[debut:]))
+    return Markup("").join(sortie)
 
 
 def localiser(valeur, lang, chemin="contenu"):
@@ -83,6 +100,7 @@ def construire_site():
         loader=FileSystemLoader(RACINE / "templates"),
         autoescape=select_autoescape(["html"]),
     )
+    env.filters["liens"] = filtre_liens
     base = C.INFOS["url_site"].rstrip("/")
     contenu = {
         **C.INFOS, "recherches": C.RECHERCHES, "parcours": C.PARCOURS, "cvs_source": C.CV,
@@ -155,6 +173,16 @@ def construire_site():
         + "\n".join(entrees) + "\n</urlset>\n", encoding="utf-8")
     (DESTINATION / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
+
+    # Page 404 : sur GitHub Pages, elle s'affiche pour toute adresse inexistante du domaine. Elle renvoie
+    # automatiquement les anciennes adresses (…/portfolio/…) vers la page équivalente du site actuel ;
+    # ce renvoi n'existe que si le site est à la racine du domaine (sinon l'ancienne adresse serait la bonne).
+    adresse = urlparse(base)
+    (DESTINATION / "404.html").write_text(
+        env.get_template("404.html").render(
+            nom=f"{C.INFOS['prenom']} {C.INFOS['nom_famille']}", url_site=base, hote=adresse.netloc,
+            ancien_dossier=ANCIEN_DOSSIER if adresse.path.strip("/") == "" else "",
+        ), encoding="utf-8")
 
     print("✓ Site personnel bilingue créé : 5 pages en français et 5 pages en anglais")
     for _, fr, _, _ in PAGES:

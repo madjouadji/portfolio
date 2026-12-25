@@ -8,7 +8,7 @@
     <h2>{{ t.prepublications }}</h2>
     <ol class="papers">
       {% for p in prepublications %}
-      <li><b><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.titre }}</a></b><span class="meta">{{ p.auteurs }} · {{ p.date }}</span><span class="meta">{{ p.statut }} · <a href="{{ p.url }}" target="_blank" rel="noopener">arXiv:{{ p.arxiv }} [{{ p.categorie }}]</a> · <a href="{{ p.url_pdf }}" target="_blank" rel="noopener">PDF</a></span></li>
+      <li><b><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.titre }}</a></b><span class="meta">{{ p.auteurs }} · {{ p.date }}</span><span class="meta">{% if p.statut %}{{ p.statut }} · {% endif %}<a href="{{ p.url }}" target="_blank" rel="noopener">arXiv:{{ p.arxiv }} [{{ p.categorie }}]</a> · <a href="{{ p.url_pdf }}" target="_blank" rel="noopener">PDF</a></span></li>
       {% endfor %}
     </ol>
     {% endif %}
