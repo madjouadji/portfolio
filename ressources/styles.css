@@ -1,19 +1,19 @@
 /* ==========================================================================
    Adji Madjou — site académique, mode jour uniquement.
-   Fond blanc uni, texte presque noir, un seul accent vert.
+   Fond blanc rosé uni, texte presque noir, un seul accent rose.
    Toutes les couleurs sont définies ci-dessous ; le reste du fichier n'utilise que ces variables.
    Une seule surface continue : aucune bordure ni séparation entre les sections.
    ========================================================================== */
 
 :root {
-  --bg: #FFFFFF;      /* fond des pages et de la barre du menu */
+  --bg: #FFF5F5;      /* blanc rosé : fond des pages et de la barre du menu */
   --text: #1B1F24;    /* texte et titres */
   --muted: #555E68;   /* texte secondaire : dates, sous-titres, détails, pied de page */
-  --line: #D5DAD7;    /* traits fins, bordures des cases de symboles */
-  --soft: #EEF4F0;    /* fond d'une ligne survolée et du bouton FR | EN */
-  --accent: #0B5D3B;  /* accent unique : liens, menu actif, traits, titres de section, codes, symboles, contours */
-  /* Le même vert sous forme d'image unie, pour le soulignement animé des papiers : à changer avec --accent. */
-  --accent-trait: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100%25' height='100%25' fill='%230B5D3B'/%3E%3C/svg%3E");
+  --line: #EBCFD6;    /* traits fins, bordures des cases de symboles */
+  --soft: #FCE4EC;    /* fond d'une ligne survolée et du bouton FR | EN */
+  --accent: #D81B60;  /* accent unique : liens, menu actif, traits, titres de section, codes, symboles, contours */
+  /* Le même rose sous forme d'image unie, pour le soulignement animé des papiers : à changer avec --accent. */
+  --accent-trait: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100%25' height='100%25' fill='%23D81B60'/%3E%3C/svg%3E");
   color-scheme: light;
 }
 
