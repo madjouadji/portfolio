@@ -63,9 +63,10 @@ une fois le site publié : n'y mettre ni téléphone ni adresse personnelle.
 ## Design (novembre 2026)
 
 - **Mode jour uniquement**, sur une seule surface continue : aucune bordure ni bloc séparé entre les sections.
-- **Fond fixe** : crème doré (jaune) avec des reflets d'automne de Sherbrooke (érable, ocre, vert mousse).
-- **Couleurs** : orange-rouge et vert (inspirés de la palette d'Anthropic) pour les accents, bleus pour les liens
-  (variables en tête de `ressources/styles.css`).
+- **Fond** : blanc uni (`#FFFFFF`), sans dégradé ni halo.
+- **Couleurs** : texte `#1B1F24`, texte secondaire `#555E68`, traits fins `#D5DAD7`, ligne survolée `#EEF4F0`
+  et un seul accent, le vert `#0B5D3B` (variables en tête de `ressources/styles.css`). Les mêmes valeurs sont
+  reprises dans `templates/404.html`, `templates/base.html` (`theme-color`) et `ressources/assets/favicon.svg`.
 - **Animations** (`ressources/js/site.js`, comme sur le site de Yassine) : entrée en cascade du contenu,
   apparition du portrait, trait sous le nom, trait du menu qui suit la souris, menu collant,
   barre de lecture, copie du courriel en un clic.
